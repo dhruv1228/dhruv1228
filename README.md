@@ -13,6 +13,7 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-dhruv2812-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/dhruv2812/)
 [![GitHub](https://img.shields.io/badge/GitHub-dhruv1228-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhruv1228)
 [![Email](https://img.shields.io/badge/Email-dhruv.pachauri__cs23%40gla.ac.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhruv.pachauri_cs23@gla.ac.in)
+[![Resume](https://img.shields.io/badge/Resume-View-6366F1?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ZPzlROoptSlVCEsKI7DsST5gYAAGvi8D/view?usp=drive_link)
 
 <br/>
 
@@ -158,6 +159,7 @@ me.say_hi()
 
 | Certificate | Issuer | Link |
 |:---|:---|:---:|
+| 💻 Software Development Intern | Bluestock Fintech Pvt. Ltd., Pune (2 Months) | [![View](https://img.shields.io/badge/View-0A66C2?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1wR7gu8CZB0-p-0NO2mLgS-nsoJ6TQE24/view?usp=drive_link) |
 | 🏦 Software Engineering Job Simulation | Commonwealth Bank — Forage (Jul 2026) | [![View](https://img.shields.io/badge/View-0A66C2?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ApZyY0CC0kdRXXUJUsmLTkvR6Ak5cqQF/view?usp=sharing) |
 | 🔷 Technology Job Simulation | Deloitte — Forage | [![View](https://img.shields.io/badge/View-0A66C2?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1GI3xZ1SoaRkRpVzrXXf8S1zjwFR8T55n/view?usp=sharing) |
 | ✅ Problem Solving Certification | HackerRank (Apr 2026) | [![View](https://img.shields.io/badge/View-0A66C2?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1vhYuQqefQUyjCi8Apwl00onr4TFlv5vr/view?usp=sharing) |
