@@ -69,6 +69,7 @@ me.say_hi()
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -129,11 +130,11 @@ me.say_hi()
 
 <br/>
 
-| 🫁 Lung Cancer Detection (CNN) |
-|:---:|
-| CNN model achieving **90% accuracy** in detecting lung cancer from CT scan images. Covers data preprocessing, model optimisation & automated classification |
-| `Python` `TensorFlow` `Keras` `CNN` |
-| [![Repo](https://img.shields.io/badge/View_Repo-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhruv1228/Lung-cancer-detection) |
+| 🫁 Lung Cancer Detection (CNN) | 💼 HireHub — AI-Powered Job Portal |
+|:---:|:---:|
+| CNN model achieving **90% accuracy** in detecting lung cancer from CT scan images. Covers data preprocessing, model optimisation & automated classification | Full-stack job portal streamlining recruitment by connecting job seekers and recruiters. Secure Spring Boot backend with JWT authentication and PostgreSQL, integrated with a responsive React frontend |
+| `Python` `TensorFlow` `Keras` `CNN` | `Java` `Spring Boot` `Spring Security (JWT)` `PostgreSQL` `React.js` `REST APIs` `JavaMail` `Maven` `Git` |
+| [![Repo](https://img.shields.io/badge/View_Repo-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhruv1228/Lung-cancer-detection) | [![Repo](https://img.shields.io/badge/View_Repo-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhruv1228) |
 
 </div>
 
