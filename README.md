@@ -31,7 +31,6 @@ class DhruvPachauri:
         self.name        = "Dhruv Pachauri"
         self.location    = "Agra, Uttar Pradesh, India 📍"
         self.education   = "B.Tech CS @ GLA University, Mathura (2023–2027)"
-        self.cgpa        = "6.94 / 10"
         self.roles       = ["Full-Stack Developer", "AI/ML Enthusiast", "Open Source Contributor"]
         self.languages   = ["Python", "Java", "JavaScript", "C", "C++"]
         self.currently   = "Seeking Software Engineering Internship 🎯"
