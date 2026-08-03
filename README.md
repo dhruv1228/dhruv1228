@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=200&section=header&text=Dhruv%20Pachauri&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20CS%20Undergrad&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=200&section=header&text=Dhruv%20Pachauri&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20CS%20Undergraduate&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <!-- TYPING SVG -->
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Building+full-stack+apps+%F0%9F%9A%80;Crafting+AI-powered+products+%F0%9F%A4%96;Solving+DSA+problems+daily+%F0%9F%A7%A9;Open+to+SWE+Internships+%F0%9F%91%8B)](https://git.io/typing-svg)
